@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALBEAT BETAK</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top py-3">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <a class="navbar-brand fw-bold" href="./index.html#Home"><img src="./imge/logo 1.png"  alt=""></a>
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+      <ul class="navbar-nav gap-lg-4 text-center">
+        <li class="nav-item">
+          <a class="nav_link active" href="./index.html#Home">Home</a>
+        </li>        
+        <li class="nav-item">
+          <a class="nav_link" href="./index.html#List">Price guide</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav_link" href="./index.html#About">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav_link" href="index.html#Services">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav_link" href="./List_your_property.html">Add Property</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav_link" href="#List">Real estate</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav_link" href="./index.html#Q_A">Q&A</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav_link active" href="#footer">Contact us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav_link" href="./index.html#Contact"><i class="fa-solid fa-user-plus"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav_link" href="./sign_up.html"><i class="fa-solid fa-right-to-bracket"></i></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+
+<section id="form_List">
+<div class="form_Home">
+  <form action="">
+
+    <div class="top_form_Home">
+
+      <select id="price">
+        <option disabled selected>Price Range</option>
+        <option value="0-500000">0 - 500,000</option>
+        <option value="500000-1000000">500,000 - 1,000,000</option>
+        <option value="1000000-3000000">1M - 3M</option>
+        <option value="3000000-5000000">3M - 5M</option>
+        <option value="5000000+">5M+</option>
+      </select>
+
+      <select id="subType">
+        <option disabled selected>Category</option>
+        <option value="residential">Residential</option>
+        <option value="commercial">Commercial</option>
+        <option value="administrative">Administrative</option>
+        <option value="medical">Medical</option>
+      </select>
+
+      <select id="propertyType">
+        <option disabled selected>Property Type</option>
+        <option value="apartment">Apartment</option>
+        <option value="villa">Villa</option>
+        <option value="duplex">Duplex</option>
+        <option value="penthouse">Penthouse</option>
+        <option value="studio">Studio</option>
+        <option value="office">Office</option>
+        <option value="shop">Shop</option>
+      </select>
+
+      <input type="text" id="locationInput" placeholder="City, Area (e.g. Cairo, New Cairo)">
+    </div>
+
+    <div class="bottom_form_Home">
+
+      <input type="text" id="keywordInput" placeholder="Keyword (e.g. apartment for rent)">
+
+      <select id="year">
+        <option disabled selected>Year Built</option>
+        <option value="2025">2025</option>
+        <option value="2024">2024</option>
+        <option value="2023">2023</option>
+        <option value="2020-2022">2020 - 2022</option>
+        <option value="2015-2019">2015 - 2019</option>
+        <option value="before-2015">Before 2015</option>
+      </select>
+
+      <select id="area">
+        <option disabled selected>Area</option>
+        <option value="0-50">0 - 50 m²</option>
+        <option value="50-100">50 - 100 m²</option>
+        <option value="100-150">100 - 150 m²</option>
+        <option value="150-200">150 - 200 m²</option>
+        <option value="200+">200+ m²</option>
+      </select>
+
+    </div>
+
+    <div class="but_form_Home">
+      <button type="button" class="search_btn" id="searchBtn">Search</button>
+      <button type="button" class="map_btn"><a href="#Map">Search on Map</a></button>
+    </div>
+
+  </form>
+</div>
+</div>
+</section>
+
+
+
+
+<section id="List">
+<div class="text-center mb-5 mt-5" id="Property_Purchases1">
+<h3 >Property Purchases</h3>
+<h2 >_____________</h2>
+</div>
+
+<div class="container cards-container">
+
+<div class="card">
+    <img src="./imge/1.jpg">
+
+    <h3>3,200,000 EGP</h3>
+    <p>Apartment 95 m² for sale in Nasr City, Cairo</p>
+    <div class="features">
+        <i class="fa-solid fa-wifi"></i>
+        <i class="fa-solid fa-shield-halved"></i>
+        <i class="fa-solid fa-bed"></i>
+        <i class="fa-solid fa-bath"></i>
+    </div>
+    <button onclick="location.href='./show.html'">Show</button>
+</div>
+
+  <div class="card">
+      <img src="./imge/2.jpg">
+      <h3>6,750,000 EGP</h3>
+      <p>Luxury apartment 140 m² in New Cairo, Fifth Settlement</p>
+      <div class="features">
+            <i class="fa-solid fa-bolt"></i>       
+            <i class="fa-solid fa-water"></i>       
+            <i class="fa-solid fa-fire"></i>        
+            <i class="fa-solid fa-tree"></i>        
+        </div>
+      <button onclick="location.href='./show.html'">Show</button>
+  </div>
+
+  <div class="card">
+      <img src="./imge/3.jpg">
+      <h3>2,850,000 EGP</h3>
+      <p>Apartment 85 m² for sale in Ain Shams, Cairo</p>
+      <div class="features">
+            <i class="fa-solid fa-car"></i>        
+            <i class="fa-solid fa-elevator"></i>    
+            <i class="fa-solid fa-snowflake"></i>   
+            <i class="fa-solid fa-bolt"></i>          
+        </div>
+      <button onclick="location.href='./show.html'">Show</button>
+  </div>
+
+  <div class="card">
+      <img src="./imge/4.jpg">
+      <h3>9,500,000 EGP</h3>
+      <p>Villa 220 m² in Sheikh Zayed, Giza</p>
+          <div class="features">
+        <i class="fa-solid fa-wifi"></i>
+        <i class="fa-solid fa-shield-halved"></i>
+        <i class="fa-solid fa-bed"></i>
+        <i class="fa-solid fa-bath"></i>
+    </div>
+      <button onclick="location.href='./show.html'">Show</button>
+  </div>
+
+  <div class="card">
+      <img src="./imge/5.jpg">
+      <h3>4,100,000 EGP</h3>
+      <p>Apartment 110 m² in October City near Mall of Arabia</p>
+              <div class="features">
+            <i class="fa-solid fa-car"></i>        
+            <i class="fa-solid fa-elevator"></i>    
+            <i class="fa-solid fa-snowflake"></i>   
+            <i class="fa-solid fa-bolt"></i>          
+        </div>
+      <button onclick="location.href='./show.html'">Show</button>
+  </div>
+
+  <div class="card">
+      <img src="./imge/6.jpg">
+      <h3>7,200,000 EGP</h3>
+      <p>Duplex 180 m² in New Administrative Capital</p>
+          <div class="features">
+        <i class="fa-solid fa-wifi"></i>
+        <i class="fa-solid fa-shield-halved"></i>
+        <i class="fa-solid fa-bed"></i>
+        <i class="fa-solid fa-bath"></i>
+    </div>
+      <button onclick="location.href='./show.html'">Show</button>
+  </div>
+
+  <div class="card">
+      <img src="./imge/7.jpg">
+      <h3>1,950,000 EGP</h3>
+      <p>Studio 60 m² for sale in Heliopolis, Cairo</p>
+      <div class="features">
+            <i class="fa-solid fa-bolt"></i>       
+            <i class="fa-solid fa-water"></i>       
+            <i class="fa-solid fa-fire"></i>        
+            <i class="fa-solid fa-tree"></i>        
+        </div>
+      <button onclick="location.href='./show.html'">Show</button>
+  </div>
+
+  <div class="card">
+      <img src="./imge/8.jpg">
+      <h3>5,600,000 EGP</h3>
+      <p>Apartment 130 m² in Madinaty with installments</p>
+      <div class="features">
+            <i class="fa-solid fa-car"></i>         
+            <i class="fa-solid fa-elevator"></i>    
+            <i class="fa-solid fa-snowflake"></i>   
+            <i class="fa-solid fa-building"></i>    
+        </div>
+      <button onclick="location.href='./show.html'">Show</button>
+  </div>
+
+</div>
+<div id="Property_Purchases_see_more" class="Property_Purchases_active mt-4">
+  <div class="container cards-container">
+
+    <div class="card">
+        <img src="./imge/1.jpg">
+        <h3>3,200,000 EGP</h3>
+        <p>Apartment 95 m² for sale in Nasr City, Cairo</p>
+        <div class="features">
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-bath"></i>
+            <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/4.jpg">
+        <h3>6,800,000 EGP</h3>
+        <p>Apartment 140 m² in New Cairo, Fifth Settlement</p>
+        <div class="features">
+            <i class="fa-solid fa-car"></i>
+            <i class="fa-solid fa-elevator"></i>
+            <i class="fa-solid fa-snowflake"></i>
+            <i class="fa-solid fa-fire"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/9.jpg">
+        <h3>2,500,000 EGP</h3>
+        <p>Apartment 80 m² in Ain Shams, Cairo</p>
+        <div class="features">
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-car"></i>
+            <i class="fa-solid fa-building"></i>
+            <i class="fa-solid fa-bolt"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/2.jpg">
+        <h3>9,200,000 EGP</h3>
+        <p>Villa 210 m² in Sheikh Zayed, Giza</p>
+        <div class="features">
+            <i class="fa-solid fa-tree"></i>
+            <i class="fa-solid fa-water"></i>
+            <i class="fa-solid fa-snowflake"></i>
+            <i class="fa-solid fa-bath"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/4.jpg">
+        <h3>4,300,000 EGP</h3>
+        <p>Apartment 120 m² in 6th October City</p>
+        <div class="features">
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-elevator"></i>
+            <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/7.jpg">
+        <h3>7,000,000 EGP</h3>
+        <p>Duplex 180 m² in New Capital</p>
+        <div class="features">
+            <i class="fa-solid fa-car"></i>
+            <i class="fa-solid fa-fire"></i>
+            <i class="fa-solid fa-bolt"></i>
+            <i class="fa-solid fa-building"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/3.jpg">
+        <h3>2,000,000 EGP</h3>
+        <p>Studio 65 m² in Heliopolis</p>
+        <div class="features">
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-snowflake"></i>
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-bath"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/8.jpg">
+        <h3>5,500,000 EGP</h3>
+        <p>Apartment 130 m² in Madinaty</p>
+        <div class="features">
+            <i class="fa-solid fa-tree"></i>
+            <i class="fa-solid fa-car"></i>
+            <i class="fa-solid fa-elevator"></i>
+            <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+  </div>
+</div>
+<div class="see_more mt-5">
+  <button id="Property_Purchases_buttn">See More</button>
+</div>
+
+
+<div class="text-center mb-5 mt-5 " id="Property_Rentals1">
+<h3>Property Rentals</h3>
+<h2>____________</h2>
+</div>
+
+<div class="container cards-container">
+
+    <div class="card">
+        <img src="./imge/1.jpg">
+        <h3>6,500 EGP / month</h3>
+        <p>Apartment 95 m² for rent in Nasr City, Cairo</p>
+        <div class="features">
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-bath"></i>
+            <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/6.jpg">
+        <h3>13,000 EGP / month</h3>
+        <p>Apartment 135 m² in New Cairo, Fifth Settlement</p>
+        <div class="features">
+            <i class="fa-solid fa-car"></i>
+            <i class="fa-solid fa-elevator"></i>
+            <i class="fa-solid fa-snowflake"></i>
+            <i class="fa-solid fa-fire"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/9.jpg">
+        <h3>4,500 EGP / month</h3>
+        <p>Apartment 85 m² in Ain Shams, Cairo</p>
+        <div class="features">
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-car"></i>
+            <i class="fa-solid fa-building"></i>
+            <i class="fa-solid fa-bolt"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/5.jpg">
+        <h3>25,000 EGP / month</h3>
+        <p>Villa 200 m² in Sheikh Zayed, Giza</p>
+        <div class="features">
+            <i class="fa-solid fa-tree"></i>
+            <i class="fa-solid fa-water"></i>
+            <i class="fa-solid fa-snowflake"></i>
+            <i class="fa-solid fa-bath"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/2.jpg">
+        <h3>8,500 EGP / month</h3>
+        <p>Apartment 115 m² in 6th October City</p>
+        <div class="features">
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-elevator"></i>
+            <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/3.jpg">
+        <h3>16,000 EGP / month</h3>
+        <p>Duplex 175 m² in New Administrative Capital</p>
+        <div class="features">
+            <i class="fa-solid fa-car"></i>
+            <i class="fa-solid fa-fire"></i>
+            <i class="fa-solid fa-bolt"></i>
+            <i class="fa-solid fa-building"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/8.jpg">
+        <h3>3,800 EGP / month</h3>
+        <p>Studio 60 m² in Heliopolis, Cairo</p>
+        <div class="features">
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-snowflake"></i>
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-bath"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/4.jpg">
+        <h3>10,000 EGP / month</h3>
+        <p>Apartment 130 m² in Madinaty</p>
+        <div class="features">
+            <i class="fa-solid fa-tree"></i>
+            <i class="fa-solid fa-car"></i>
+            <i class="fa-solid fa-elevator"></i>
+            <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+</div>
+<div id="Property_Rentals_see_more" class="Property_Rentals_active mt-4">
+  <div class="container cards-container">
+
+    <div class="card">
+        <img src="./imge/9.jpg">
+        <h3>6,000 EGP / month</h3>
+        <p>Apartment 90 m² for rent in Nasr City, Cairo</p>
+        <div class="features">
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-bath"></i>
+            <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/1.jpg">
+        <h3>12,000 EGP / month</h3>
+        <p>Apartment 140 m² in New Cairo, Fifth Settlement</p>
+        <div class="features">
+            <i class="fa-solid fa-car"></i>
+            <i class="fa-solid fa-elevator"></i>
+            <i class="fa-solid fa-snowflake"></i>
+            <i class="fa-solid fa-fire"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/3.jpg">
+        <h3>4,200 EGP / month</h3>
+        <p>Apartment 80 m² in Ain Shams</p>
+        <div class="features">
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-car"></i>
+            <i class="fa-solid fa-building"></i>
+            <i class="fa-solid fa-bolt"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/8.jpg">
+        <h3>22,000 EGP / month</h3>
+        <p>Villa 200 m² in Sheikh Zayed</p>
+        <div class="features">
+            <i class="fa-solid fa-tree"></i>
+            <i class="fa-solid fa-water"></i>
+            <i class="fa-solid fa-snowflake"></i>
+            <i class="fa-solid fa-bath"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/7.jpg">
+        <h3>8,000 EGP / month</h3>
+        <p>Apartment 110 m² in 6th October City</p>
+        <div class="features">
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-elevator"></i>
+            <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/6.jpg">
+        <h3>15,000 EGP / month</h3>
+        <p>Duplex 170 m² in New Administrative Capital</p>
+        <div class="features">
+            <i class="fa-solid fa-car"></i>
+            <i class="fa-solid fa-fire"></i>
+            <i class="fa-solid fa-bolt"></i>
+            <i class="fa-solid fa-building"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/5.jpg">
+        <h3>3,500 EGP / month</h3>
+        <p>Studio 60 m² in Heliopolis</p>
+        <div class="features">
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-snowflake"></i>
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-bath"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/4.jpg">
+        <h3>10,500 EGP / month</h3>
+        <p>Apartment 130 m² in Madinaty</p>
+        <div class="features">
+            <i class="fa-solid fa-tree"></i>
+            <i class="fa-solid fa-car"></i>
+            <i class="fa-solid fa-elevator"></i>
+            <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+  </div>
+</div>
+
+<div class="see_more mt-5">
+  <button id="Property_Rentals_buttn">See More</button>
+</div>
+
+
+<div class="text-center mb-5 mt-5" id="Hotel1">
+<h3>Hotel</h3>
+<h2>_______</h2>
+</div>
+
+<div class="container cards-container">
+
+    <div class="card">
+        <img src="./imge/4.jpg">
+        <h3>1,200 EGP / night</h3>
+        <p>Deluxe room with king bed, WiFi, AC, and city view. Includes breakfast.</p>
+        <div class="features">
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-snowflake"></i>
+            <i class="fa-solid fa-mug-saucer"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/7.jpg">
+        <h3>2,100 EGP / night</h3>
+        <p>Luxury suite with living area, smart TV, minibar, and balcony.</p>
+        <div class="features">
+            <i class="fa-solid fa-tv"></i>
+            <i class="fa-solid fa-wine-bottle"></i>
+            <i class="fa-solid fa-sofa"></i>
+            <i class="fa-solid fa-house-chimney"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/1.jpg">
+        <h3>850 EGP / night</h3>
+        <p>Standard room with double bed, WiFi, AC, and private bathroom.</p>
+        <div class="features">
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-snowflake"></i>
+            <i class="fa-solid fa-bath"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/5.jpg">
+        <h3>3,800 EGP / night</h3>
+        <p>Executive suite with jacuzzi, king bed, and panoramic view.</p>
+        <div class="features">
+            <i class="fa-solid fa-hot-tub-person"></i>
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-mountain"></i>
+            <i class="fa-solid fa-wifi"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/8.jpg">
+        <h3>1,400 EGP / night</h3>
+        <p>Superior room with twin beds, work desk, and free breakfast.</p>
+        <div class="features">
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-pen-ruler"></i>
+            <i class="fa-solid fa-mug-saucer"></i>
+            <i class="fa-solid fa-wifi"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/2.jpg">
+        <h3>2,900 EGP / night</h3>
+        <p>Family suite with 2 bedrooms, living room, and kitchen.</p>
+        <div class="features">
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-couch"></i>
+            <i class="fa-solid fa-kitchen-set"></i>
+            <i class="fa-solid fa-wifi"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/6.jpg">
+        <h3>700 EGP / night</h3>
+        <p>Budget room with single bed, WiFi, and shared lounge.</p>
+        <div class="features">
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-couch"></i>
+            <i class="fa-solid fa-house-chimney"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/9.jpg">
+        <h3>1,900 EGP / night</h3>
+        <p>Premium room with balcony, smart TV, and pool access.</p>
+        <div class="features">
+            <i class="fa-solid fa-house-chimney"></i>
+            <i class="fa-solid fa-tv"></i>
+            <i class="fa-solid fa-water"></i>
+            <i class="fa-solid fa-wifi"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+</div>
+
+
+<div id="Hotel_see_more" class="Hotel_active mt-4">
+  <div class="container cards-container">
+
+    <div class="card">
+        <img src="./imge/3.jpg">
+        <h3>1,600 EGP / night</h3>
+        <p>Modern room with king bed, WiFi, AC, and city skyline view.</p>
+        <div class="features">
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-snowflake"></i>
+            <i class="fa-solid fa-building"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/7.jpg">
+        <h3>2,400 EGP / night</h3>
+        <p>Luxury suite with jacuzzi, minibar, and hotel services.</p>
+        <div class="features">
+            <i class="fa-solid fa-hot-tub-person"></i>
+            <i class="fa-solid fa-wine-bottle"></i>
+            <i class="fa-solid fa-couch"></i>
+            <i class="fa-solid fa-house-chimney"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/2.jpg">
+        <h3>950 EGP / night</h3>
+        <p>Comfort room with double bed, WiFi, and private bathroom.</p>
+        <div class="features">
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-bath"></i>
+            <i class="fa-solid fa-snowflake"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/8.jpg">
+        <h3>4,200 EGP / night</h3>
+        <p>Royal suite with luxury furniture, jacuzzi, and sea view.</p>
+        <div class="features">
+            <i class="fa-solid fa-hot-tub-person"></i>
+            <i class="fa-solid fa-couch"></i>
+            <i class="fa-solid fa-mountain"></i>
+            <i class="fa-solid fa-bed"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/3.jpg">
+        <h3>1,300 EGP / night</h3>
+        <p>Cozy room with twin beds, AC, WiFi, and breakfast included.</p>
+        <div class="features">
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-snowflake"></i>
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-mug-saucer"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/4.jpg">
+        <h3>3,100 EGP / night</h3>
+        <p>Family suite with large space, TV, and kitchen.</p>
+        <div class="features">
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-tv"></i>
+            <i class="fa-solid fa-kitchen-set"></i>
+            <i class="fa-solid fa-couch"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/9.jpg">
+        <h3>800 EGP / night</h3>
+        <p>Simple budget room with WiFi and shared facilities.</p>
+        <div class="features">
+            <i class="fa-solid fa-bed"></i>
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-house-chimney"></i>
+            <i class="fa-solid fa-couch"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+    <div class="card">
+        <img src="./imge/6.jpg">
+        <h3>2,000 EGP / night</h3>
+        <p>Premium room with balcony, minibar, and gym access.</p>
+        <div class="features">
+            <i class="fa-solid fa-house-chimney"></i>
+            <i class="fa-solid fa-wine-bottle"></i>
+            <i class="fa-solid fa-dumbbell"></i>
+            <i class="fa-solid fa-tv"></i>
+        </div>
+        <button onclick="location.href='./show.html'">Show</button>
+    </div>
+
+  </div>
+</div>
+
+<div class="see_more mt-5">
+  <button id="Hotel_buttn">See More</button>
+</div>
+
+</section>
+
+
+
+
+<section id="Map">
+    <div class="text-center mb-5 mt-5" id="Property_Purchases1">
+<h3 >Map</h3>
+<h2 >_______</h2>
+</div>
+<div class="container">
+    <div class="description_map">
+        <div class="iframe-container my-5">
+            <iframe src="https://www.google.com/maps?q=Tahrir%20Square%20Cairo&output=embed" allowfullscreen loading="lazy"></iframe>
+        </div>
+    </div>
+</div>
+</div>
+</section>
+
+
+
+<section class="Links mt-5">
+    <div class="container-fluid">
+    <div class="row">
+      <div class="col-md-3 col-sm-6 mb-3">
+        <ul>
+          <li> <h5>Properties for Sale</h5></li>
+          <li> <a href="">Properties in Egypt</a></li>
+          <li> <a href="">Properties in Cairo</a></li>
+          <li><a href="">Properties in Alexandria </a></li>
+          <li> <a href="">Cairo Compounds</a></li>
+          <li> <a href="">Hurghada Compounds</a></li>
+          <li> <a href="">Sharm El-Sheikh Compounds</a></li>
+          <li> <a href="">Dahab Compounds</a></li>
+        </ul>
+      </div>
+            <div class="col-md-3 col-sm-6 mb-3">
+        <ul>
+          <li> <h5>Properties for Sale</h5></li>
+          <li> <a href="">Properties in Egypt</a></li>
+          <li> <a href="">Properties in Cairo</a></li>
+          <li><a href="">Properties in Alexandria </a></li>
+          <li> <a href="">Cairo Compounds</a></li>
+          <li> <a href="">Hurghada Compounds</a></li>
+          <li> <a href="">Sharm El-Sheikh Compounds</a></li>
+          <li> <a href="">Dahab Compounds</a></li>
+        </ul>
+      </div>
+            <div class="col-md-3 col-sm-6 mb-3">
+        <ul>
+          <li> <h5>Properties for Sale</h5></li>
+          <li> <a href="">Properties in Egypt</a></li>
+          <li> <a href="">Properties in Cairo</a></li>
+          <li><a href="">Properties in Alexandria </a></li>
+          <li> <a href="">Cairo Compounds</a></li>
+          <li> <a href="">Hurghada Compounds</a></li>
+          <li> <a href="">Sharm El-Sheikh Compounds</a></li>
+          <li> <a href="">Dahab Compounds</a></li>
+        </ul>
+      </div>
+            <div class="col-md-3 col-sm-6 mb-3">
+        <ul>
+          <li> <h5>Properties for Sale</h5></li>
+          <li> <a href="">Properties in Egypt</a></li>
+          <li> <a href="">Properties in Cairo</a></li>
+          <li><a href="">Properties in Alexandria </a></li>
+          <li> <a href="">Cairo Compounds</a></li>
+          <li> <a href="">Hurghada Compounds</a></li>
+          <li> <a href="">Sharm El-Sheikh Compounds</a></li>
+          <li> <a href="">Dahab Compounds</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<footer class="footer" id="footer">
+  <div class="footer_Contact_Us container-fluid">
+    <div class="row align-items-center">
+      <div class="col-md-4 col-12">
+        <form class="footer-form">
+          <input type="text" placeholder="Name" required>
+          <input type="email" placeholder="Email" required>
+          <textarea placeholder="Message" required></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </div>
+
+      <div class="col-md-4 col-12 text-center footer-links">
+        <a href="mailto:info@ALBEATBETAK.com"><i class="fa-solid fa-envelope"></i> info@ALBEATBETAK.com</a>
+        <a href="#"><i class="fa-brands fa-facebook"></i> Facebook</a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i> TikTok</a>
+        <a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+      </div>
+      
+      <div class="col-md-4 col-12 text-center imge_footer">
+        <img src="./imge/logo 1.png" alt="Logo">
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<script src="./js/main.js"></script>
+</body>
+</html>
